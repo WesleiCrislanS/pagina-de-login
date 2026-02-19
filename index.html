@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre-se/Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="recuperar-senha.html">
+</head>
+<body>
+    <header class="header-sugestao">
+        <a href="pagina-sugestao.html" target="_blank" class="btn-sugestao">
+            💡 Deixe sua Sugestão
+        </a>
+    </header>
+
+    <main class="container-login">
+        <form action="/login" method="POST">
+
+            
+            <h2>Entrar</h2>
+            
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu E-mail" required>
+            </div>
+
+            <div class="input-group">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua Senha" required>
+                <div class="auxilio-login">
+                    <a href="recuperar-senha.html" target="_blank" class="link-esqueci">Esqueci minha senha</a>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-entrar">Acessar Conta</button>
+        </form>
+    </main>
+    
+</body>
+</html>
